@@ -26,11 +26,14 @@
 
 **May 27 2017**  
 &nbsp; &nbsp; &nbsp; &nbsp; 1. Evaluated the Buzzer Beep Program initially by uploading it to the robot.   
-&nbsp; &nbsp; &nbsp; &nbsp; 2. The given code possessed a main function containing a while loop. This throws an error and hence the while loop must be detected  
+&nbsp; &nbsp; &nbsp; &nbsp; 2. The given code possessed a main function containing a while loop. This throws an error and  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; hence the while loop must be detected  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; during the time of testing and removed completely or replaced by a for loop.   
-&nbsp; &nbsp; &nbsp; &nbsp; 3. Ran into difficulties while trying to develop the unit test since the Embedded C program must be compiled using vanilla GCC and    
+&nbsp; &nbsp; &nbsp; &nbsp; 3. Ran into difficulties while trying to develop the unit test since the Embedded C program must  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; be compiled using vanilla GCC and    
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; not AVR-GCC. The vanilla GCC could not compile the the delay functions properly.   
-&nbsp; &nbsp; &nbsp; &nbsp; 4. Researched about possible solutions for the error and concluded that GCC could not successfully compile certain functions and   
+&nbsp; &nbsp; &nbsp; &nbsp; 4. Researched about possible solutions for the error and concluded that GCC could not  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;successfully compile certain functions and   
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; they would either have to be redefined or mocked.   
 
 
