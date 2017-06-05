@@ -11,7 +11,7 @@
 ---
 
 **May 25 2017**  
-&nbsp; &nbsp; &nbsp; &nbsp;  1. Understood AVR-GCC compilation steps - Compiling, Linking and Object to Hex   conversion.  
+&nbsp; &nbsp; &nbsp; &nbsp;  1. Understood AVR-GCC compilation steps - Compiling, Linking and Object to Hex conversion.  
 &nbsp; &nbsp; &nbsp; &nbsp; 2. Looked into how  header files are typically written for micro controllers and in   particular for  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; AVR family.  
 &nbsp; &nbsp; &nbsp; &nbsp; 3. Looked up what Unity was and went over how to use Unity with native builds.  
