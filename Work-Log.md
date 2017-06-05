@@ -63,7 +63,7 @@
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 3. Successfully fixed the the error by replacing the missing file and creating the required  
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; directories for Mock function generation.  
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 4. Generated a Unit Test to verify all functions in the Buzzer Program by using the Mock  
-&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Delay functions.   
+&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Delay functions.   
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 5. Accessed the results of the Unit Test and saved the contents into a .csv file.   
 
 
