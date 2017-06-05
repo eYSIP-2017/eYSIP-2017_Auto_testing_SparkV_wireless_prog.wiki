@@ -69,4 +69,5 @@
 &nbsp; &nbsp; &nbsp; &nbsp; 1. [Procedure to Generate Mock Functions](https://github.com/ThrowTheSwitch/CMock/blob/master/docs/CMock_Summary.md)  
 &nbsp; &nbsp; &nbsp; &nbsp; 2. [Ruby 2.4.1 Download](https://www.ruby-lang.org/en/news/2017/03/22/ruby-2-4-1-released/)
 
+---
 
