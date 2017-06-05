@@ -47,7 +47,8 @@
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; hence the while loop must be detected  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; during the time of testing and removed completely or replaced by a for loop.   
 &nbsp; &nbsp; &nbsp; &nbsp; 3. Ran into difficulties while trying to develop the Unit Test since the Embedded C  
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; program must be compiled using vanilla GCC and not AVR-GCC. The vanilla GCC could not compile the the delay functions properly.   
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; program must be compiled using vanilla GCC and not AVR-GCC. The vanilla GCC could  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; not compile the the delay functions properly.   
 &nbsp; &nbsp; &nbsp; &nbsp; 4. Researched about possible solutions for the error and concluded that GCC could not  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;successfully compile certain functions and   
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; they would either have to be redefined or mocked.  
