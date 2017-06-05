@@ -26,7 +26,7 @@
 
 **May 26 2017**  
 &nbsp; &nbsp; &nbsp; &nbsp; 1. Wrote a Program to control the BAR LEDs on the FireBird V and tested the program by  
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;uploading it to the robot.   
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; uploading it to the robot.   
 &nbsp; &nbsp; &nbsp; &nbsp; 2. Downloaded Unity and read about how Unit Tests are to be performed and their      
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; requirements.  
 &nbsp; &nbsp; &nbsp; &nbsp; 3. Edited the Headerfile for the Atmega2560 so that its registers were now accessible  
@@ -50,14 +50,14 @@
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; program must be compiled using vanilla GCC and not AVR-GCC. The vanilla GCC could  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; not compile the the delay functions properly.   
 &nbsp; &nbsp; &nbsp; &nbsp; 4. Researched about possible solutions for the error and concluded that GCC could not  
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;successfully compile certain functions and   
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; successfully compile certain functions and   
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; they would either have to be redefined or mocked.  
 
 ---  
 
 **May 29 2017**  
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 1. Downloaded Cmock and understood the requirements and the procedure to generate  
-&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; Mock Functions.  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mock Functions.  
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 2. Ran into an error due to a missing file while trying to generate Mock delay function to  
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; render the Buzzer Program testable.  
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 3. Successfully fixed the the error by replacing the missing file and creating the required  
