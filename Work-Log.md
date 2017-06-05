@@ -56,11 +56,15 @@
 ---  
 
 **May 29 2017**  
-&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 1. Downloaded Cmock and understood the requirements and the procedure to generate Mock Functions.  
-&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 2. Ran into an error due to a missing file while trying to generate Mock delay function to render the Buzzer Program testable.  
-&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 3. Successfully fixed the the error by replacing the missing file and creating the required directories for Mock  
+&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 1. Downloaded Cmock and understood the requirements and the procedure to generate  
+&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; Mock Functions.  
+&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 2. Ran into an error due to a missing file while trying to generate Mock delay function to  
+&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; render the Buzzer Program testable.  
+&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 3. Successfully fixed the the error by replacing the missing file and creating the required  
+&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; directories for Mock  
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; function generation.  
-&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 4. Generated a Unit Test to verify all functions in the Buzzer Program by using the Mock Delay functions.   
+&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 4. Generated a Unit Test to verify all functions in the Buzzer Program by using the Mock  
+&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; Delay functions.   
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 5. Accessed the results of the Unit Test and saved the contents into a .csv file.   
 
 
