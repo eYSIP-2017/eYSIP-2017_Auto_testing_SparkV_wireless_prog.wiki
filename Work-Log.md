@@ -7,7 +7,8 @@
 
 **May 25 2017**  
 &nbsp; &nbsp; &nbsp; &nbsp;  1. Understood avr-gcc compilation steps - Compiling, Linking and Object to Hex   conversion.  
-&nbsp; &nbsp; &nbsp; &nbsp; 2. Looked into how  header files are typically written for micro controllers and in   particular for AVR family.  
+&nbsp; &nbsp; &nbsp; &nbsp; 2. Looked into how  header files are typically written for micro controllers and in   particular for  
+&nbsp; &nbsp; &nbsp; &nbsp; AVR family.  
 &nbsp; &nbsp; &nbsp; &nbsp; 3. Downloaded Unity and went over how to use unity with native builds.  
 &nbsp; &nbsp; &nbsp; &nbsp; 4. Completed the Experiments given for the FireBird V and verified them by uploading to the FireBird.  
 
