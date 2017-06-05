@@ -41,7 +41,7 @@
 
 ---
 
-**May 27 2017**
+**May 27 2017**  
 &nbsp; &nbsp; &nbsp; &nbsp; 1. Evaluated the Buzzer Beep Program initially by uploading it to the robot.   
 &nbsp; &nbsp; &nbsp; &nbsp; 2. The given code possessed a main function containing a while loop. This throws an error and  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; hence the while loop must be detected  
