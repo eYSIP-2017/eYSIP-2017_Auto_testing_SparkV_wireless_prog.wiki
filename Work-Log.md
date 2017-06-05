@@ -11,7 +11,8 @@
 ---
 
 **May 25 2017**  
-&nbsp; &nbsp; &nbsp; &nbsp;  1. Understood AVR-GCC compilation steps - Compiling, Linking and Object to Hex conversion.  
+&nbsp; &nbsp; &nbsp; &nbsp;  1. Understood AVR-GCC compilation steps - Compiling, Linking and Object to Hex  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; conversion.  
 &nbsp; &nbsp; &nbsp; &nbsp; 2. Looked into how  header files are typically written for micro controllers and in   particular for  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; AVR family.  
 &nbsp; &nbsp; &nbsp; &nbsp; 3. Looked up what Unity was and went over how to use Unity with native builds.  
@@ -40,7 +41,7 @@
 
 ---
 
-**May 27 2017**  
+**May 27 2017**
 &nbsp; &nbsp; &nbsp; &nbsp; 1. Evaluated the Buzzer Beep Program initially by uploading it to the robot.   
 &nbsp; &nbsp; &nbsp; &nbsp; 2. The given code possessed a main function containing a while loop. This throws an error and  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; hence the while loop must be detected  
@@ -51,6 +52,7 @@
 &nbsp; &nbsp; &nbsp; &nbsp; 4. Researched about possible solutions for the error and concluded that GCC could not  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;successfully compile certain functions and   
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; they would either have to be redefined or mocked.  
+
 ---  
 
 
