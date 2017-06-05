@@ -64,8 +64,7 @@
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; directories for Mock function generation.  
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 4. Generated a Unit Test to verify all functions in the Buzzer Program by using the Mock  
 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Delay functions.   
-&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 5. Accessed the results of the Unit Test and saved the contents into a .csv file.
-
+&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; 5. Accessed the results of the Unit Test and saved the contents into a .csv file.  
 **References**:  
 &nbsp; &nbsp; &nbsp; &nbsp; 1. [Procedure to Generate Mock Functions](https://github.com/ThrowTheSwitch/CMock/blob/master/docs/CMock_Summary.md)  
 &nbsp; &nbsp; &nbsp; &nbsp; 2. [Ruby 2.4.1 Download](https://www.ruby-lang.org/en/news/2017/03/22/ruby-2-4-1-released/)
