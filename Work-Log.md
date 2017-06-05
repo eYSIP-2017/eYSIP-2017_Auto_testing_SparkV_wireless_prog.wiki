@@ -1,17 +1,27 @@
+---
 **May 24 2017**  
 &nbsp; &nbsp; &nbsp; &nbsp; 1. Revisited Concepts in C Programming  
 &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;           * Scope of variables - Use of Extern keyword, Local vs Global, Static, Register Variables  
 &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;           * Header files  
 &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;           * Complier directives and C macros  
- &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;          * Pointers  
+ &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;          * Pointers    
+**References**:   
+&nbsp; &nbsp; &nbsp; &nbsp; 1. [Basics of C Programming ](https://www.tutorialspoint.com/cprogramming/cprogramming_tutorial.pdf)
+
+---
 
 **May 25 2017**  
-&nbsp; &nbsp; &nbsp; &nbsp;  1. Understood avr-gcc compilation steps - Compiling, Linking and Object to Hex   conversion.  
+&nbsp; &nbsp; &nbsp; &nbsp;  1. Understood AVR-GCC compilation steps - Compiling, Linking and Object to Hex   conversion.  
 &nbsp; &nbsp; &nbsp; &nbsp; 2. Looked into how  header files are typically written for micro controllers and in   particular for  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; AVR family.  
-&nbsp; &nbsp; &nbsp; &nbsp; 3. Downloaded Unity and went over how to use unity with native builds.  
+&nbsp; &nbsp; &nbsp; &nbsp; 3. Looked up what Unity was and went over how to use Unity with native builds.  
 &nbsp; &nbsp; &nbsp; &nbsp; 4. Completed the Experiments given for the FireBird V and verified them by uploading to the  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;FireBird.  
+**References**:  
+&nbsp; &nbsp; &nbsp; &nbsp; 1. [Compiling and Linking using AVR-GCC](http://www.atmel.com/webdoc/avrlibcreferencemanual/group__demo__project_1demo_project_compile.html)  
+&nbsp; &nbsp; &nbsp; &nbsp; 2. [Unity ](http://www.throwtheswitch.org/unity)
+
+---
 
 **May 26 2017**  
 &nbsp; &nbsp; &nbsp; &nbsp; 1. Wrote a Program to control the BAR LEDs on the FireBird V and tested the program by  
@@ -23,17 +33,25 @@
 &nbsp; &nbsp; &nbsp; &nbsp; 4. Developed a Unit test for the BAR LED Program and verified the program using Unit  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Testing.  
 &nbsp; &nbsp; &nbsp; &nbsp; 5. Went over the Concept of Mocking functions using CMock.  
+**References**:  
+&nbsp; &nbsp; &nbsp; &nbsp; 1. [Download Unity ](https://github.com/ThrowTheSwitch/Unity)  
+&nbsp; &nbsp; &nbsp; &nbsp; 2. [CMock](http://www.throwtheswitch.org/cmock)  
+&nbsp; &nbsp; &nbsp; &nbsp; 3. [Concept of Mocking Functions ](http://blogs.grammatech.com/unit-testing-c-programs-with-mock-functions)
+
+---
 
 **May 27 2017**  
 &nbsp; &nbsp; &nbsp; &nbsp; 1. Evaluated the Buzzer Beep Program initially by uploading it to the robot.   
 &nbsp; &nbsp; &nbsp; &nbsp; 2. The given code possessed a main function containing a while loop. This throws an error and  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; hence the while loop must be detected  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; during the time of testing and removed completely or replaced by a for loop.   
-&nbsp; &nbsp; &nbsp; &nbsp; 3. Ran into difficulties while trying to develop the unit test since the Embedded C program must  
+&nbsp; &nbsp; &nbsp; &nbsp; 3. Ran into difficulties while trying to develop the Unit Test since the Embedded C program must  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; be compiled using vanilla GCC and    
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; not AVR-GCC. The vanilla GCC could not compile the the delay functions properly.   
 &nbsp; &nbsp; &nbsp; &nbsp; 4. Researched about possible solutions for the error and concluded that GCC could not  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;successfully compile certain functions and   
-&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; they would either have to be redefined or mocked.   
+&nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; they would either have to be redefined or mocked.  
+---  
+
 
 
