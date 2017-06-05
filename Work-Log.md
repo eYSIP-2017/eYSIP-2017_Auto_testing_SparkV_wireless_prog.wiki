@@ -14,11 +14,14 @@
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;FireBird.  
 
 **May 26 2017**  
-&nbsp; &nbsp; &nbsp; &nbsp; 1. Wrote a Program to control the BAR LEDs on the FireBird V and tested the program by   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; uploading it to the robot.   
+&nbsp; &nbsp; &nbsp; &nbsp; 1. Wrote a Program to control the BAR LEDs on the FireBird V and tested the program by  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;uploading it to the robot.   
 &nbsp; &nbsp; &nbsp; &nbsp; 2. Downloaded Unity and read about how Unit Tests are to be performed and their      
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; requirements.  
-&nbsp; &nbsp; &nbsp; &nbsp; 3. Edited the Headerfile for the Atmega2560 so that its registers were now accessible       &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Testing.  
-&nbsp; &nbsp; &nbsp; &nbsp; 4. Developed a Unit test for the BAR LED Program and verified the program using Unit      &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Testing.  
+&nbsp; &nbsp; &nbsp; &nbsp; 3. Edited the Headerfile for the Atmega2560 so that its registers were now accessible  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Testing.  
+&nbsp; &nbsp; &nbsp; &nbsp; 4. Developed a Unit test for the BAR LED Program and verified the program using Unit  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Testing.  
 &nbsp; &nbsp; &nbsp; &nbsp; 5. Went over the Concept of Mocking functions using CMock.  
 
 **May 27 2017**  
